@@ -1,6 +1,6 @@
 # Metadata Stripper
 
-[![Build APK](https://github.com/palma-ipa/MetadataStripper/actions/workflows/build.yml/badge.svg)](https://github.com/palma-ipa/MetadataStripper/actions/workflows/build.yml)
+[![Build APK](https://github.com/larpingpalma/MetadataStripper/actions/workflows/build.yml/badge.svg)](https://github.com/larpingpalma/MetadataStripper/actions/workflows/build.yml)
 ![Android 10+](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
